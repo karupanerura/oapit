@@ -3,7 +3,7 @@ module github.com/karupanerura/oapit
 go 1.22.2
 
 require (
-	github.com/alecthomas/kong v0.9.0
+	github.com/alecthomas/kong v1.17.0
 	github.com/getkin/kin-openapi v0.124.0
 )
 
